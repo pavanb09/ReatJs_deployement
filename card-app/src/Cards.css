@@ -1,0 +1,24 @@
+.cards-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+}
+
+
+.card-container{
+    width: 16rem;
+    margin:1rem;
+    padding: 5px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-color: grey;
+}
+.heading{
+    font-size: 1.2rem;
+    color: brown;
+}
+img{
+    width: 60%;
+}
