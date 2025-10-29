@@ -1,0 +1,27 @@
+
+.main{
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+
+}
+.h{
+  width: 25rem;
+  background-color: rgb(27, 27, 68);
+  color: white;
+  text-align: center;
+}
+
+h4{
+  font-size: 1.3rem;
+}
+
+li{
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.span1{
+  font-weight: 100;
+}
